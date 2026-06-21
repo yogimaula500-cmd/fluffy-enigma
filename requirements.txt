@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+matplotlib
+requests
+python-dotenv
+sentence-transformers
+web3
+gql
+tqdm
